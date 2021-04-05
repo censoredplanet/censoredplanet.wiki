@@ -1,1 +1,1 @@
-Welcome to the censoredplanet wiki!
+Welcome to the Censored Planet wiki! Here you will find resources, guides, progress updates and FAQs related to the [Censored Planet observatory](https://censoredplanet.org/) and it's measurements and data. 
